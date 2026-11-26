@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.purplle.rtotracker",
+        "sha256_cert_fingerprints": ["25:F9:05:B3:34:8C:FA:A9:8D:70:31:2F:A3:57:FB:A0:9A:CC:B1:93:F8:E8:AB:1E:E7:BE:53:8A:B9:91:83:57"]
+      }
+    }]
